@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FFF5F7;
+  --foreground: #4a4a4a;
+  --light-pink: #FFB6C1;
+  --pastel-bg: #FFF5F7;
+  --accent-pink: #FF69B4;
+  --soft-gold: #FFD700;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-lightPink: var(--light-pink);
+  --color-pastelBg: var(--pastel-bg);
+  --color-accentPink: var(--accent-pink);
+  --color-softGold: var(--soft-gold);
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-pacifico), var(--font-great-vibes), cursive;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+.font-heading {
+  font-family: var(--font-pacifico), cursive;
+}
+
+.font-fancy {
+  font-family: var(--font-great-vibes), cursive;
+}
